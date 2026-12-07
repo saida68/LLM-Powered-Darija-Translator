@@ -191,16 +191,6 @@ A successful request must include:
 
 The expected response is the translated text in Moroccan Darija using Arabic script.
 
-## 11. Future Improvements
-
-Possible extensions include:
-- Speech-to-text translation.
-- Text-to-speech playback.
-- Additional source languages.
-- Integration of lightweight local language models.
-
-
-
 ## UML Diagrams
 
 ### 1. Class Diagram
