@@ -199,6 +199,19 @@ Possible extensions include:
 - Additional source languages.
 - Integration of lightweight local language models.
 
+
+
+## UML Diagrams
+
+### 1. Class Diagram
+
+![Class Diagram](diagrams/Class%20Diagram.png)
+
+### 2. Deployment Diagram
+
+![Deployment Diagram](diagrams/Deployment%20Diagram.png)
+
+
 ## 12. Author
 
 Developed as part of **Mini Project 2: LLM-powered RESTful Web Service**, under the supervision of **Pr. El Habib Nfaoui**.
